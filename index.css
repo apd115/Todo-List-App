@@ -1,0 +1,40 @@
+
+.body{
+    display:flex;
+    justify-content: center;
+    background-color: cadetblue;
+    font-family: sans-serif;
+    font-size: 15px;
+   
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  
+}
+
+.input{
+    padding:20px;
+    border-radius: 5px;
+}
+    
+.button{
+    padding:20px;
+    border-radius: 5px;
+    color:blue;
+}
+
+.ul{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.button{
+    
+}
+.button:hover{
+    color: blueviolet;
+}
